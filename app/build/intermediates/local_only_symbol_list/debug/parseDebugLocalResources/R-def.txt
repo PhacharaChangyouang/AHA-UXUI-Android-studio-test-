@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string appointment
+string caresync
+string find_clinic
+string home
+string medical_reports
+string my_appointment
+string my_doctor
+string next_appointment_banner
+string pharmacy
+string profile
+string reports
+string search_placeholder
+string view_profile
+string view_reports
+string welcome_user
+string what_do_you_need
+style Theme.AHAHealthAssistant

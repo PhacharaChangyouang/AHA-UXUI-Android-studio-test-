@@ -1,0 +1,355 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:1:1-19:12
+INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:1:1-19:12
+INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:1:1-19:12
+INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:1:1-19:12
+MERGED from [io.coil-kt:coil-compose:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\ee56920ce6f50cf548a9e41b3a0cf3ea\transformed\jetified-coil-compose-2.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\feeaf1d3d8c648f9d1d819fa498d1535\transformed\jetified-coil-compose-base-2.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\f3cbed3db9d8c6162f0a196893140712\transformed\jetified-coil-2.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.30.1] D:\android app ui\Tast\caches\8.13\transforms\84964950185eab3c61ec20cea98f436d\transformed\jetified-accompanist-drawablepainter-0.30.1\AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.compose.material3:material3:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\3d56a7a7dc19d2764e5d4f9a0dcb29de\transformed\jetified-material3-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\2e4b01bcc68ae154cfc23a15790db7a1\transformed\navigation-common-2.7.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\634484dcc01b7faa628a687fc7356d81\transformed\navigation-runtime-2.7.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\170c3427e84454dea8da87c5fcf6bcba\transformed\navigation-common-ktx-2.7.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\1417fe83f2c8a2eff2026fc944badaca\transformed\navigation-runtime-ktx-2.7.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\2c4bb0f2cb7de8297ea2ec474c0c014f\transformed\jetified-navigation-compose-2.7.3\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\6149f25c461ea0f6532798bd3987b7f5\transformed\jetified-activity-ktx-1.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\83232182fa364d3b172632a4a367b211\transformed\jetified-activity-compose-1.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\bebc3e0f30ff68da5bf76381d82135bb\transformed\jetified-material-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\b85660b9ffbe00ef6a95f5a02a0ed79d\transformed\jetified-material-ripple-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-core:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\d2ebd626ab3833e3dc48c81a75e31f2c\transformed\jetified-material-icons-core-1.4.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\6187a81ac93efa99b87a2322ee97b155\transformed\jetified-foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\5799510a4e9d6a75af31eff2a0185179\transformed\jetified-animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\698235f3ee35156fd9bf755e25e6c165\transformed\jetified-animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\e9d2dd6f9881401bd133943fd20ca12c\transformed\jetified-foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\d783c5e3daf5846fb5974827879feb70\transformed\jetified-ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\bef75bda9054b7eedbdab6a06228dd2e\transformed\jetified-ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\f68bf1efbcc5e4e31caa35b38b545175\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\fe7280db67d5446070ba8ee2c3c477ac\transformed\jetified-ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\c7103606fb43ab59584031101987ee7e\transformed\jetified-ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\f73c55cbeb5379d789b1f0f2ce82bfde\transformed\jetified-ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\9cb2b0f4b8e1178f602597cf35820f2a\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] D:\android app ui\Tast\caches\8.13\transforms\4982ce8178ec8642303fb5c0bac3e002\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\a1994db55d1b7d98daf437b480e3e555\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\18e5be43bdef161503622aa723fa1bbe\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\60bc9082ba31b76ded6fce70e67ed64b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\android app ui\Tast\caches\8.13\transforms\0584683ac16035ff63e6e8a05ab279bf\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\a83834443d745380caa4bff8156db769\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\47768511f20515968bb6c88e1527f816\transformed\jetified-lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\71a1e80f7007d8ed5e531a7c2b924fc9\transformed\jetified-ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\36742758601884af66b22829c78c774b\transformed\jetified-activity-1.9.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\24355ab36398d4072793b1d95b0fbdc0\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [io.coil-kt:coil-base:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\e757b18cde7ad856133d0421718d6185\transformed\jetified-coil-base-2.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-ktx:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\c83446e71a28a4676b2fdc186fc220fc\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\29b8adf05f242bfd9a5349cf8f51181f\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] D:\android app ui\Tast\caches\8.13\transforms\d91207a1d9aef4afd5039412a10db3c3\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] D:\android app ui\Tast\caches\8.13\transforms\7aa67d1a155876483b425b32aa6f4430\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] D:\android app ui\Tast\caches\8.13\transforms\2443615647f66acc13849f990e3b7dfd\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\5cd9c6d89ce5a41e22c51fa61bb10a84\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\2f83a4c93bf5503e887bc404877b7ce3\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\d1a709c238235a55fa0cebcc524e9af9\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\267cb5528d8e217d2202fdef78515742\transformed\jetified-runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\b684902b48f0a4fd80f7091c27ff5bef\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\android app ui\Tast\caches\8.13\transforms\c42d262b49fd80ab28cc4284cae8a01b\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\f77c2cd2b758583ca7778cfec186ce22\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\ccf8bfa307ff90cf2ae9cdc1868f32e7\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\638948166cf7fe4aeb91db618f5a8dba\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\8ff10e32a023d10491d41b3a6cee695f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] D:\android app ui\Tast\caches\8.13\transforms\27d7021b2ca189f0c7ba73ca399430f8\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+	package
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:2:5-38
+		INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:4:5-18:19
+INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:4:5-18:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\f77c2cd2b758583ca7778cfec186ce22\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\f77c2cd2b758583ca7778cfec186ce22\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\8ff10e32a023d10491d41b3a6cee695f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\8ff10e32a023d10491d41b3a6cee695f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:9:9-35
+	android:label
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:7:9-28
+	android:roundIcon
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:8:9-54
+	android:icon
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:6:9-43
+	android:allowBackup
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:10:9-56
+activity#com.aha.healthassistant.MainActivity
+ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:11:9-17:20
+	android:exported
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:12:13-36
+	android:name
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:11:19-70
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:13:13-16:29
+action#android.intent.action.MAIN
+ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:14:17-69
+	android:name
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:14:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:15:17-77
+	android:name
+		ADDED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml:15:27-74
+uses-sdk
+INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+MERGED from [io.coil-kt:coil-compose:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\ee56920ce6f50cf548a9e41b3a0cf3ea\transformed\jetified-coil-compose-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\ee56920ce6f50cf548a9e41b3a0cf3ea\transformed\jetified-coil-compose-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\feeaf1d3d8c648f9d1d819fa498d1535\transformed\jetified-coil-compose-base-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\feeaf1d3d8c648f9d1d819fa498d1535\transformed\jetified-coil-compose-base-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\f3cbed3db9d8c6162f0a196893140712\transformed\jetified-coil-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\f3cbed3db9d8c6162f0a196893140712\transformed\jetified-coil-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.30.1] D:\android app ui\Tast\caches\8.13\transforms\84964950185eab3c61ec20cea98f436d\transformed\jetified-accompanist-drawablepainter-0.30.1\AndroidManifest.xml:21:5-23:42
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.30.1] D:\android app ui\Tast\caches\8.13\transforms\84964950185eab3c61ec20cea98f436d\transformed\jetified-accompanist-drawablepainter-0.30.1\AndroidManifest.xml:21:5-23:42
+MERGED from [androidx.compose.material3:material3:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\3d56a7a7dc19d2764e5d4f9a0dcb29de\transformed\jetified-material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\3d56a7a7dc19d2764e5d4f9a0dcb29de\transformed\jetified-material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\2e4b01bcc68ae154cfc23a15790db7a1\transformed\navigation-common-2.7.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\2e4b01bcc68ae154cfc23a15790db7a1\transformed\navigation-common-2.7.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\634484dcc01b7faa628a687fc7356d81\transformed\navigation-runtime-2.7.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\634484dcc01b7faa628a687fc7356d81\transformed\navigation-runtime-2.7.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\170c3427e84454dea8da87c5fcf6bcba\transformed\navigation-common-ktx-2.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\170c3427e84454dea8da87c5fcf6bcba\transformed\navigation-common-ktx-2.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\1417fe83f2c8a2eff2026fc944badaca\transformed\navigation-runtime-ktx-2.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\1417fe83f2c8a2eff2026fc944badaca\transformed\navigation-runtime-ktx-2.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\2c4bb0f2cb7de8297ea2ec474c0c014f\transformed\jetified-navigation-compose-2.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.3] D:\android app ui\Tast\caches\8.13\transforms\2c4bb0f2cb7de8297ea2ec474c0c014f\transformed\jetified-navigation-compose-2.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\6149f25c461ea0f6532798bd3987b7f5\transformed\jetified-activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\6149f25c461ea0f6532798bd3987b7f5\transformed\jetified-activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\83232182fa364d3b172632a4a367b211\transformed\jetified-activity-compose-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\83232182fa364d3b172632a4a367b211\transformed\jetified-activity-compose-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\bebc3e0f30ff68da5bf76381d82135bb\transformed\jetified-material-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\bebc3e0f30ff68da5bf76381d82135bb\transformed\jetified-material-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\b85660b9ffbe00ef6a95f5a02a0ed79d\transformed\jetified-material-ripple-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\b85660b9ffbe00ef6a95f5a02a0ed79d\transformed\jetified-material-ripple-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\d2ebd626ab3833e3dc48c81a75e31f2c\transformed\jetified-material-icons-core-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core:1.4.1] D:\android app ui\Tast\caches\8.13\transforms\d2ebd626ab3833e3dc48c81a75e31f2c\transformed\jetified-material-icons-core-1.4.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\6187a81ac93efa99b87a2322ee97b155\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\6187a81ac93efa99b87a2322ee97b155\transformed\jetified-foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\5799510a4e9d6a75af31eff2a0185179\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\5799510a4e9d6a75af31eff2a0185179\transformed\jetified-animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\698235f3ee35156fd9bf755e25e6c165\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\698235f3ee35156fd9bf755e25e6c165\transformed\jetified-animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\e9d2dd6f9881401bd133943fd20ca12c\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\e9d2dd6f9881401bd133943fd20ca12c\transformed\jetified-foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\d783c5e3daf5846fb5974827879feb70\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\d783c5e3daf5846fb5974827879feb70\transformed\jetified-ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\bef75bda9054b7eedbdab6a06228dd2e\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\bef75bda9054b7eedbdab6a06228dd2e\transformed\jetified-ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\f68bf1efbcc5e4e31caa35b38b545175\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\f68bf1efbcc5e4e31caa35b38b545175\transformed\jetified-ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\fe7280db67d5446070ba8ee2c3c477ac\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\fe7280db67d5446070ba8ee2c3c477ac\transformed\jetified-ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\c7103606fb43ab59584031101987ee7e\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\c7103606fb43ab59584031101987ee7e\transformed\jetified-ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\f73c55cbeb5379d789b1f0f2ce82bfde\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\f73c55cbeb5379d789b1f0f2ce82bfde\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\9cb2b0f4b8e1178f602597cf35820f2a\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\9cb2b0f4b8e1178f602597cf35820f2a\transformed\jetified-ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] D:\android app ui\Tast\caches\8.13\transforms\4982ce8178ec8642303fb5c0bac3e002\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] D:\android app ui\Tast\caches\8.13\transforms\4982ce8178ec8642303fb5c0bac3e002\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\a1994db55d1b7d98daf437b480e3e555\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\a1994db55d1b7d98daf437b480e3e555\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\18e5be43bdef161503622aa723fa1bbe\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\18e5be43bdef161503622aa723fa1bbe\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\60bc9082ba31b76ded6fce70e67ed64b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\60bc9082ba31b76ded6fce70e67ed64b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\android app ui\Tast\caches\8.13\transforms\0584683ac16035ff63e6e8a05ab279bf\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\android app ui\Tast\caches\8.13\transforms\0584683ac16035ff63e6e8a05ab279bf\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\a83834443d745380caa4bff8156db769\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\a83834443d745380caa4bff8156db769\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\47768511f20515968bb6c88e1527f816\transformed\jetified-lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\47768511f20515968bb6c88e1527f816\transformed\jetified-lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\71a1e80f7007d8ed5e531a7c2b924fc9\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\71a1e80f7007d8ed5e531a7c2b924fc9\transformed\jetified-ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\36742758601884af66b22829c78c774b\transformed\jetified-activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] D:\android app ui\Tast\caches\8.13\transforms\36742758601884af66b22829c78c774b\transformed\jetified-activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\24355ab36398d4072793b1d95b0fbdc0\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\24355ab36398d4072793b1d95b0fbdc0\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [io.coil-kt:coil-base:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\e757b18cde7ad856133d0421718d6185\transformed\jetified-coil-base-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.4.0] D:\android app ui\Tast\caches\8.13\transforms\e757b18cde7ad856133d0421718d6185\transformed\jetified-coil-base-2.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\c83446e71a28a4676b2fdc186fc220fc\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\c83446e71a28a4676b2fdc186fc220fc\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\29b8adf05f242bfd9a5349cf8f51181f\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\29b8adf05f242bfd9a5349cf8f51181f\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] D:\android app ui\Tast\caches\8.13\transforms\d91207a1d9aef4afd5039412a10db3c3\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] D:\android app ui\Tast\caches\8.13\transforms\d91207a1d9aef4afd5039412a10db3c3\transformed\jetified-appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] D:\android app ui\Tast\caches\8.13\transforms\7aa67d1a155876483b425b32aa6f4430\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] D:\android app ui\Tast\caches\8.13\transforms\7aa67d1a155876483b425b32aa6f4430\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] D:\android app ui\Tast\caches\8.13\transforms\2443615647f66acc13849f990e3b7dfd\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] D:\android app ui\Tast\caches\8.13\transforms\2443615647f66acc13849f990e3b7dfd\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\5cd9c6d89ce5a41e22c51fa61bb10a84\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\5cd9c6d89ce5a41e22c51fa61bb10a84\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\2f83a4c93bf5503e887bc404877b7ce3\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\2f83a4c93bf5503e887bc404877b7ce3\transformed\jetified-lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\d1a709c238235a55fa0cebcc524e9af9\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\d1a709c238235a55fa0cebcc524e9af9\transformed\jetified-runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\267cb5528d8e217d2202fdef78515742\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\267cb5528d8e217d2202fdef78515742\transformed\jetified-runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\b684902b48f0a4fd80f7091c27ff5bef\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\b684902b48f0a4fd80f7091c27ff5bef\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\android app ui\Tast\caches\8.13\transforms\c42d262b49fd80ab28cc4284cae8a01b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\android app ui\Tast\caches\8.13\transforms\c42d262b49fd80ab28cc4284cae8a01b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\f77c2cd2b758583ca7778cfec186ce22\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\f77c2cd2b758583ca7778cfec186ce22\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\ccf8bfa307ff90cf2ae9cdc1868f32e7\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\ccf8bfa307ff90cf2ae9cdc1868f32e7\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\638948166cf7fe4aeb91db618f5a8dba\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\android app ui\Tast\caches\8.13\transforms\638948166cf7fe4aeb91db618f5a8dba\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\8ff10e32a023d10491d41b3a6cee695f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\8ff10e32a023d10491d41b3a6cee695f\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] D:\android app ui\Tast\caches\8.13\transforms\27d7021b2ca189f0c7ba73ca399430f8\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] D:\android app ui\Tast\caches\8.13\transforms\27d7021b2ca189f0c7ba73ca399430f8\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+	tools:ignore
+		ADDED from [com.google.accompanist:accompanist-drawablepainter:0.30.1] D:\android app ui\Tast\caches\8.13\transforms\84964950185eab3c61ec20cea98f436d\transformed\jetified-accompanist-drawablepainter-0.30.1\AndroidManifest.xml:23:9-39
+	android:minSdkVersion
+		INJECTED from D:\android app ui\Tast\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\f77c2cd2b758583ca7778cfec186ce22\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\android app ui\Tast\caches\8.13\transforms\f77c2cd2b758583ca7778cfec186ce22\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\android app ui\Tast\caches\8.13\transforms\52b6e0d3c1fc409a1b136b973f6696f2\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\android app ui\Tast\caches\8.13\transforms\b351efd73338a9fb173ce01dd1be68c8\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\8d37b361309997b833557560b676123c\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.1] D:\android app ui\Tast\caches\8.13\transforms\54be9c9a648ae2a1855149dccb565489\transformed\jetified-ui-test-manifest-1.5.1\AndroidManifest.xml:24:13-63
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.aha.healthassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.aha.healthassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] D:\android app ui\Tast\caches\8.13\transforms\19aa364fc5cb6c7774ba16183460a25b\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] D:\android app ui\Tast\caches\8.13\transforms\0f1a0d6029932a74fcbcb0e76d375746\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92

@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Tast</string>
+    <string name="caresync">caresync</string>
+    <string name="search_placeholder">Search for medicine and hospitals</string>
+    <string name="welcome_user">Welcome %1$s</string>
+    <string name="view_reports">View Reports</string>
+    <string name="view_profile">View Profile</string>
+    <string name="next_appointment_banner">Your next appointment in 3 days -></string>
+    <string name="what_do_you_need">What do you need?</string>
+    <string name="my_doctor">My doctor</string>
+    <string name="medical_reports">Medical Reports</string>
+    <string name="find_clinic">Find Clinic</string>
+    <string name="my_appointment">My Appointment</string>
+    <string name="home">Home</string>
+    <string name="pharmacy">Pharmacy</string>
+    <string name="appointment">Appointment</string>
+    <string name="reports">Reports</string>
+    <string name="profile">Profile</string>
+</resources>
